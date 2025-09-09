@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class LeapYear {
+    public static Scanner scanner = new Scanner(System.in);
+
+    public static String getInput(String prompt) {
+        System.out.print(prompt);
+        return scanner.nextLine();
+    }
+
+    public static int getIntInput(String prompt) {
+        System.out.print(prompt);
+        return scanner.nextInt();
+    }
+
+    public static void main(String[] args) {
+        int askyear = getIntInput("Enter a year: ");
+        if (askyear % 4 == 0 && askyear % 100 != 0 || askyear % 400 == 0) {
+            System.out.println(askyear + " " + "is a leap year");
+        }else{
+            System.out.println(askyear + " " + "is not a leap year");
+        }
+    }
+}
